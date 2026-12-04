@@ -127,7 +127,7 @@ details>div{padding:0 16px 16px}
 ul{padding-left:1.2em;margin:0 0 .9em}
 li{margin-bottom:.35em}
 .stagenav{background:var(--bg);border-bottom:1px solid var(--line);margin-top:18px}
-@media(min-width:1000px){.stagenav{position:sticky;top:53px;z-index:20}}
+@media(min-width:1000px){.stagenav{position:sticky;top:89px;z-index:20}}
 .stagenav ol{list-style:none;margin:0;padding:0;display:flex;overflow-x:auto;scrollbar-width:none}
 .stagenav li{margin:0;flex:1 0 auto}
 .stagenav a{display:flex;gap:8px;align-items:center;padding:10px 12px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px;border-bottom:3px solid transparent;white-space:nowrap}
@@ -209,7 +209,7 @@ footer{font-size:14px;color:var(--mute)}
 .mode{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
 .mode button{font:600 14px "Atkinson Hyperlegible Next",sans-serif;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:40px;cursor:pointer}
 .mode button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-.phone{border:10px solid #111;border-radius:36px;height:680px;max-height:84vh;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#15171b;font-size:14px;position:relative;width:100%;max-width:340px}
+.phone{color-scheme:light;border:10px solid #111;border-radius:36px;height:680px;max-height:84vh;overflow:hidden;display:flex;flex-direction:column;background:#fff;color:#15171b;font-size:14px;position:relative;width:100%;max-width:340px}
 @media(max-width:780px){.phone{margin:0 auto;height:640px}}
 .bar{display:flex;justify-content:space-between;padding:6px 16px;font-size:12px;font-weight:700;background:#fff}
 .dm{background:#fdecea;color:#7a1d12;font-size:12px;text-align:center;padding:5px 8px;font-weight:600}
@@ -313,8 +313,8 @@ textarea.fld:disabled{background:#f1f2f4}
 <div>
 <span class="who">Premium: $39, $89 or $279</span>
 <span class="k">3. Keep improving</span>
-<div class="path"><span>▶ A lesson on the error they just fixed</span><span>↩ Fix the rest of the same essay</span><span>✎ Practice tests with AI feedback</span></div>
-<div class="m"><b>Paid Order, the outcome</b>Premium is for learners who want lessons on their mistakes, which a checker doesn't give.</div>
+<div class="path"><span>▶ A lesson on the error they just fixed</span><span>↩ Fix the rest of the same essay</span><span>✎ Unlimited practice tests</span></div>
+<div class="m"><b>Paid Orders, the outcome</b>Premium is for learners who want lessons on their mistakes, which a checker doesn't give.</div>
 </div>
 </div>
 <div class="row" style="margin-top:16px"><a class="btn red" href="#prototype/0">Try the prototype</a><a class="btn ghost" href="#journey">Walk through the journey</a></div>
@@ -340,7 +340,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <h2 id="h-aud">Target Audience</h2>
 <p>Thai adults who have already taken IELTS, are <b>stuck on one skill (usually Writing)</b>, and need a higher band before a fixed date: a retake, an application deadline or a conditional offer.</p></div>
 <div class="two" style="align-items:start">
-<div class="card"><h3 class="ct">Job to be done</h3><p class="jtbd">"My Writing keeps landing on 5.5 and my deadline is coming. I need to know exactly <u>where I lose marks and how to fix it</u>, so I don't pay for another test that ends the same way."</p></div>
+<div class="card"><h3 class="ct">Job to be done</h3><p class="jtbd">My Writing keeps landing on 5.5 and my deadline is coming. I need to know exactly <u>where I lose marks and how to fix it</u>, so I don't pay for another test that ends the same way.</p></div>
 <div class="card"><h3 class="ct">Composite profile</h3><p>Overall band at or close to what they need, but Writing at 5.5, below the per-skill minimum their university asks for. Has sat the test once or twice. Working or recently graduated. Studies alone with YouTube and free material, and may have bought a video course before. <span class="src">Built from public learner posts, not a real person.</span></p></div>
 </div>
 <h3 class="sub">What drives them, what they do, what stops them</h3>
@@ -353,15 +353,15 @@ textarea.fld:disabled{background:#f1f2f4}
 </ul></div>
 <div class="card"><h4 class="ct">Behaviour</h4><ul>
 <li>Search in Thai for "free IELTS Writing check", "free Writing checker website", "is 6.5 hard", "One Skill Retake price".</li>
-<li>Discover IELTS content on TikTok and YouTube, then check Pantip or reviews before buying.</li>
-<li>Ask ChatGPT to mark essays, or post them on Pantip asking "is this good enough?"</li>
-<li>Compare courses by how many essays a teacher marks.</li>
+<li>Discover IELTS content on TikTok and YouTube, then check Pantip or reviews before buying <em class="ev">hypothesis</em>.</li>
+<li>Ask ChatGPT to mark essays; a few post them on Pantip asking "is this good enough?" <em class="ev">hypothesis</em></li>
+<li>Compare courses by how many essays a teacher marks <em class="ev">hypothesis</em>.</li>
 </ul></div>
 <div class="card"><h4 class="ct">Barriers</h4><ul>
-<li><b>Price.</b> The most-mentioned topic (19 of 67 posts). "Free" appears in 7 groups of search suggestions.</li>
+<li><b>Price.</b> The most-mentioned topic (19 of 67 public learner comments we coded). "Free" appears in 7 groups of search suggestions.</li>
 <li><b>Time.</b> Working; can't follow a live class (7 of 67).</li>
 <li><b>Trust in AI marking.</b></li>
-<li><b>Fear of being sold to.</b> Reluctant to leave a phone number.</li>
+<li><b>Fear of being sold to.</b> Reluctant to leave a phone number <em class="ev">hypothesis</em>.</li>
 <li><b>"YouTube has it all."</b> 8 of 67 rely on free material.</li>
 </ul></div>
 </div>
@@ -370,8 +370,8 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="card"><h4 class="ct">Why Premium is relevant</h4><p>Writing is the lowest-scoring skill for Thai Academic candidates (average 5.81, IELTS 2024–25 data). They don't know how to fix it, and video lessons plus practice with feedback address that.</p></div>
 <div class="card"><h4 class="ct">A deadline creates urgency</h4><p>A retake or application date gives a reason to act now, so no salesperson has to manufacture urgency.</p></div>
 <div class="card"><h4 class="ct">Organic can reach them</h4><p>They search for a free checker in clear, specific queries, so we show up where they already look.</p></div>
-<div class="card"><h4 class="ct">Comfortable learning independently</h4><p>They know the test and have a score and essays. They already know the test. What they lack is a result they can trust.</p></div>
-<div class="card"><h4 class="ct">The price has an anchor</h4><p>3 months of Premium costs about a third of one test fee (<em class="ev">assumption</em>, depends on the exchange rate). The payer may be the learner, a parent or an employer.</p></div>
+<div class="card"><h4 class="ct">Comfortable learning independently</h4><p>They know the test and already have a score and old essays. What they lack is feedback they can trust.</p></div>
+<div class="card"><h4 class="ct">The price has an anchor</h4><p>3 months of Premium costs about a third of one test fee (<em class="ev">assumption</em>, depends on the exchange rate). The payer may be the learner or an employer.</p></div>
 <div class="card"><h4 class="ct">Big enough to start</h4><p>About 54% of Thai Academic candidates score below 6.5 overall, and Writing is their weakest skill. IELTS doesn't publish candidate numbers by country, so this shows direction only.</p></div>
 </div>
 <div class="two">
@@ -384,7 +384,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="why"><b>Why Thailand, IELTS and Writing</b><ul>
 <li><b>Self-serve is already possible:</b> PREP has a Thai site, takes THB via PromptPay and card, and supports LINE login.</li>
 <li><b>Learners already look for the entry product:</b> free Writing checks appear in Thai search suggestions.</li>
-<li><b>There's pushback against sales calls,</b> so a self-serve path has a reason to exist next to the consultant funnel.</li>
+<li><b>At least one learner review complains about sales calls,</b> so a self-serve path has a reason to exist next to the consultant funnel.</li>
 <li><b>Writing first,</b> because it's the weakest skill and an essay lets us point at the exact sentence that loses marks. Premium still sells all four skills; Speaking can follow the same pattern.</li>
 <li>Indonesia was considered, but the learner evidence was much thinner. TOEIC × Taiwan was dropped because the TOEIC video course there still said "coming soon".</li>
 </ul></div>
@@ -444,7 +444,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="chs-in">
 <div class="node p"><b>Google organic <span class="role">Primary</span></b>Reaches people already searching for a free check, the highest-intent traffic</div>
 <div class="node"><b>TikTok + YouTube <span class="role s">Proof</span></b>Shows a real fix in 45 seconds and builds reach</div>
-<div class="node"><b>Pantip + Facebook groups <span class="role s">Presence</span></b>Where learners already ask strangers to mark essays</div>
+<div class="node"><b>Pantip + Facebook groups <span class="role s">Presence</span></b>Where learners talk about IELTS and sometimes ask for essay marking</div>
 <div class="node"><b>Google Search ads <span class="role s">Support</span></b>Buys enough early traffic to read Try → First Fix</div>
 </div>
 <div class="arr" aria-hidden="true">→</div>
@@ -475,7 +475,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <tr><td>Task 2 check page (main landing page)</td><td>ตรวจ writing ielts ฟรี, เว็บ ตรวจ writing ielts ฟรี, ตรวจ ielts writing task 2</td><td>Paste box first. Below: the four criteria in Thai, what the AI can and can't do, FAQ</td></tr>
 <tr><td>Task 1 check page</td><td>ตรวจ ielts writing task 1</td><td>Same tool for Task 1, after Task 2 works</td></tr>
 <tr><td>English check page</td><td>ielts ai writing checker</td><td>Thai learners also search in English</td></tr>
-<tr><td>Band samples</td><td>ielts writing task 2 sample answer, ielts writing 6.5 sample, ielts writing 6.5 to 7. task 2 topics</td><td>One paragraph at 5.5 and 6.5, the difference, then "check yours". Repeated by exam topic</td></tr>
+<tr><td>Band samples</td><td>ielts writing task 2 sample answer, ielts writing 6.5 sample, ielts writing 6.5 to 7</td><td>One paragraph at 5.5 and 6.5, the difference, then "check yours". Repeated by exam topic</td></tr>
 <tr><td>Band explainer</td><td>ielts 6.5 ยากไหม, ielts ต้องได้เท่าไหร่</td><td>What Writing 6.5 looks like on each criterion, with the tool</td></tr>
 <tr><td>One Skill Retake post (already ranking)</td><td>IELTS One Skill Retake สอบใหม่ writing, ielts one skill retake ราคา</td><td>Add "Before you retake, check your Writing"</td></tr>
 <tr><td>AI check vs teacher</td><td>รับ ตรวจ ielts writing</td><td>Searchers may want a paid marker. The page says plainly that AI is instant, pinpoints sentences and is free but can't answer questions, while a teacher can, at a cost. Closing line: <i>"Check free first. If you still want a teacher, you'll know exactly what to ask."</i></td></tr>
@@ -485,7 +485,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <dl class="grid5">
 <dt>Why this channel</dt><dd>Thai learners meet IELTS on social first, then go and check. A 45-second fix shows the product working before anyone visits the site <em class="ev">hypothesis</em>.</dd>
 <dt>Format</dt><dd>Two jobs, two kinds of content. <b>Attract:</b> real retake stories (on Thai YouTube, real-person stories reach 120K–630K views; Writing lessons mostly 1K–70K). <b>Prove:</b> split-screen "fix in 45 seconds" clips. Plus 8–12 minute Task 2 walkthroughs on YouTube, where Thai learners search for Writing lessons.</dd>
-<dt>Route to the tool</dt><dd>Each series has its own on-screen short link (for example prep.th/fix) plus a UTM-tagged bio link. Comments invite learners to post <b>one sentence</b> they're unsure of; we reply with a video fixing it.</dd>
+<dt>Route to the tool</dt><dd>Each series has its own on-screen PREP short link plus a UTM-tagged bio link. Comments invite learners to post <b>one sentence</b> they're unsure of; we reply with a video fixing it.</dd>
 <dt>Who makes it</dt><dd>3–4 videos a week, assuming a Thai-speaking teacher on camera about 4 hours a week <em class="ev">assumption</em>. Without one, only the text-on-screen pillars run. Creator partnerships are paid, labelled as ads and measured apart from organic.</dd>
 <dt>Before the tool is live</dt><dd>Videos start with team-written sample essays and the CTA "Try a free Writing check". Once the check page is live, the CTA becomes "Paste your essay".</dd>
 </dl>
@@ -501,18 +501,18 @@ textarea.fld:disabled{background:#f1f2f4}
 </div></details>
 <details><summary>Pantip and Facebook study groups <span class="role s">Presence</span></summary><div>
 <dl class="grid5">
-<dt>Why this channel</dt><dd>Learners already post essays there asking strangers to mark them, and a Thai tutoring centre's post sharing a free checker already ranks on Google. Sharing free checkers in communities is existing behaviour.</dd>
+<dt>Why this channel</dt><dd>We found a learner on Pantip asking strangers to mark an essay, and a Thai tutoring centre's post sharing a free checker ranked on Google in one search. Sharing free checkers in communities looks like existing behaviour <em class="ev">hypothesis</em>.</dd>
 <dt>Format</dt><dd>One clearly labelled PREP academic team account. Reply to essay requests with <b>one sentence-level comment</b>, "checked with PREP's free AI tool", and a link for the rest. A weekly "common mistakes" post. Always with admin permission and within group rules.</dd>
 <dt>Route to the tool</dt><dd>A UTM-tagged link in every reply and post.</dd>
 <dt>What we don't do</dt><dd>We don't use fake accounts, write our own reviews or pose as a learner, and we don't send private messages about plans or prices. We also don't mark full essays by hand for free: Premium has no teacher, so the community should see what the learner will actually buy.</dd>
-<dt>Risk</dt><dd>Pantip's IELTS tag is shrinking (about 70% fewer topics a year from 2018 to 2025), and some Facebook groups are run by tutors who may say no. Then effort moves to Pantip replies and TikTok comment replies.</dd>
+<dt>Risk</dt><dd>Pantip's IELTS tag is shrinking (from 250 topics in 2018 to 70 in 2025), and some Facebook groups are run by tutors who may say no. Then effort moves to Pantip replies and TikTok comment replies.</dd>
 </dl></div></details>
 <details><summary>Google Search ads <span class="role s">Support</span></summary><div>
 <dl class="grid5">
-<dt>Why this channel</dt><dd>Same intent as organic, measurable through the same funnel, and live from launch, while new pages have no ranking yet. The first goal is <b>enough early traffic to read Try → First Fix</b>. Orders come later.</dd>
+<dt>Why this channel</dt><dd>Same intent as organic, measurable through the same funnel, and switched on once the check page is live, while new pages have no ranking yet. The first goal is <b>enough early traffic to read Try → First Fix</b>. Orders come later.</dd>
 <dt>Structure</dt><dd><b>Group 1, checking:</b> free check and checker queries → check page, read separately because "free" pulls price-sensitive people. <b>Group 2, retake:</b> One Skill Retake → retake post with the tool, closer to paying intent. <b>Group 3, course search,</b> only once ad orders pay back → plans page with "check your essay free first". Negatives: PDF, jobs. We don't bid on competitor names.</dd>
-<dt>Bidding goal</dt><dd>"Result received" first, because early orders are too few; then First Fix Success; then Paid Order once volume allows.</dd>
-<dt>Guardrail</dt><dd>Don't stop the flow based on ads traffic alone, because "free" searchers may differ from the core segment. Ad spend grows only when orders show it pays back (see <a href="#measure">Measurement</a>).</dd>
+<dt>Bidding goal</dt><dd>Result Rate first, because early orders are too few; then First Fix Success Rate; then Paid Orders once volume allows.</dd>
+<dt>Guardrail</dt><dd>Don't stop the flow based on ads traffic alone, because "free" searchers may differ from the core segment. Ad spend grows only when the cost per order stays below PREP's target (see <a href="#measure">Measurement</a>).</dd>
 </dl></div></details>
 <div class="two">
 <div class="why"><b>Build on what PREP Thailand already has</b><ul>
@@ -600,7 +600,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="two">
 <div class="pos"><b>If it works</b>Keep the page; test variants of the content below the fold.</div>
 <div class="neg"><b>If it doesn't</b><ul>
-<li><b>Submit Success below today's page:</b> look at the page before the offer. Make pasting easier: pre-filled prompt, less text.</li>
+<li><b>Submit Success below today's page:</b> fix the page itself before changing the offer. Make pasting easier: pre-filled prompt, less text.</li>
 <li><b>Band disputed often:</b> widen the range or hide the band, keep the issues.</li>
 <li><b>Issues disputed above PREP's threshold:</b> stop showing issues and go back to scores only. This is the stop rule for the whole idea.</li>
 </ul></div>
@@ -617,17 +617,17 @@ textarea.fld:disabled{background:#f1f2f4}
 <li><b>Fix one sentence:</b> the original, a short rule, a box to rewrite it, then <i>"Check my fix"</i>. Free users fix one sentence with up to two checks, which don't use up the monthly check.</li>
 <li><b>Three outcomes:</b> passed, <i>"Issue fixed: unclear pronoun reference"</i>, old and new side by side; partly, <i>"One part still off: …"</i>, try again; not passed after two tries, <i>"Show a sample fix."</i></li>
 <li><b>The band stays the same.</b> One fixed sentence is unlikely to change a band, and claiming otherwise would make learners doubt the rest of the result.</li>
-<li><b>Free check used up this month:</b> <i>"You've used this month's free Writing check. It renews on {date}. You can still fix the two issues you saw."</i></li>
+<li><b>Free check used up this month:</b> <i>"You've used this month's free Writing check. It renews on {date}. You can still fix one of the two issues you saw."</i></li>
 </ol>
 <a class="btn red" href="#prototype/3">Open screen 4: try fixing the sentence yourself</a>
 <h4 class="sub">Design decisions</h4>
 <div class="scroll"><table>
 <thead><tr><th>Decision</th><th>Why this approach</th><th>Why not the alternative</th></tr></thead>
 <tbody>
-<tr><td>Sign-in here, not earlier</td><td>They've just seen real mistakes, so the reason to sign in (see them all, fix one) is clear. The account comes after the value.</td><td>Sign-in before the first result, like the current page.</td></tr>
+<tr><td>Sign-in here, not earlier</td><td>They've just seen real mistakes, so the reason to sign in (see them all, fix one) is clear. The account comes after the value.</td><td>Locking every issue behind sign-in, as the current page does.</td></tr>
 <tr><td>One sentence, not the whole essay</td><td>Doable on a phone in under a minute, with a clear before and after <em class="ev">hypothesis</em>. It answers the fear of reading feedback without knowing how to fix it.</td><td>Rewriting a full essay: too much effort at the moment of first trust.</td></tr>
 <tr><td>Checked, with a two-try limit</td><td>The check stands in for "asking the teacher": they learn whether they got it right. The limit keeps a clear line between free and Premium.</td><td>Unchecked rewrites (no feedback) or unlimited checks (no reason to pay).</td></tr>
-<tr><td>Uses the existing free monthly check</td><td>It adds no new cost or policy for PREP.</td><td>A new free allowance that needs finance approval before launch.</td></tr>
+<tr><td>Uses the existing free monthly check</td><td>It builds on an allowance PREP already gives, so the only new cost is the sentence checks.</td><td>A new free allowance that needs finance approval before launch.</td></tr>
 </tbody></table></div>
 <h4 class="sub">Measure</h4>
 <div class="measure">
@@ -650,13 +650,13 @@ textarea.fld:disabled{background:#f1f2f4}
 <h4 class="sub">The buying decision, from the learner's side</h4>
 <p style="font-size:15px">By now the learner has a score, a list of their mistakes and one sentence they fixed. Before paying they still need five answers. Each is answered by something on screen, and each has a signal that tells us whether it worked.</p>
 <div class="stairs">
-<div class="stair"><span class="n">1</span><q>"Is this really my problem?"</q><p><small>Answered in Try</small>Issues quoted from their own essay, from their weakest criterion.</p><p><small>Signal</small>Issue agreement rate</p></div>
-<div class="stair"><span class="n">2</span><q>"Can I actually fix it?"</q><p><small>Answered in First Fix</small>The sentence they fixed, before and after, at the top of the screen.</p><p><small>Signal</small>First Fix Success</p></div>
-<div class="stair"><span class="n">3</span><q>"Will paying teach me something a free checker won't?"</q><p><small>Answered in Decide</small>A sample lesson on the exact error they fixed, then a Week 1 preview <em class="ev">assumption</em> lessons exist by error type, or at least by criterion.</p><p><small>Signal</small>Lesson opens and completion</p></div>
+<div class="stair"><span class="n">1</span><q>"Is this really my problem?"</q><p><small>Answered in Try</small>Issues quoted from their own essay, from their weakest criterion.</p><p><small>Signal</small>Issue disagreement rate</p></div>
+<div class="stair"><span class="n">2</span><q>"Can I actually fix it?"</q><p><small>Answered in First Fix</small>The sentence they fixed, before and after, at the top of the screen.</p><p><small>Signal</small>First Fix Success Rate</p></div>
+<div class="stair"><span class="n">3</span><q>"Will paying teach me something a free checker won't?"</q><p><small>Answered in Decide</small>A sample lesson on the exact error they fixed, then a Week 1 preview (<em class="ev">assumption</em>: lessons exist by error type, or at least by criterion).</p><p><small>Signal</small>Lesson opens and completion</p></div>
 <div class="stair"><span class="n">4</span><q>"Is it worth the money?"</q><p><small>Answered in Decide</small>Full prices with the total as big as the monthly price; what's included and what isn't; their alternatives side by side.</p><p><small>Signal</small>Plans viewed → checkout</p></div>
 <div class="stair"><span class="n">5</span><q>"Which plan, and is it safe to pay?"</q><p><small>Answered in Decide + Buy</small>Exam date → the shortest plan that lasts past it is labelled. Nothing preselected. Refund rule before payment.</p><p><small>Signal</small>Plan mix and Checkout-to-Purchase Rate</p></div>
 </div>
-<span class="paid">→ Paid Order, with no one calling</span>
+<span class="paid">→ A paid order, with no one calling</span>
 <div class="row" style="margin-top:14px"><a class="btn red" href="#prototype/4">Open screens 5–6: What's next and plans</a></div>
 <h4 class="sub">No sales team: the product does the consultant's job</h4>
 <p style="font-size:15px">Today, PREP Thailand's ads lead to a phone-number form and a consultant call. In this flow nobody calls, so each part of that conversation moves into a screen.</p>
@@ -682,7 +682,7 @@ textarea.fld:disabled{background:#f1f2f4}
 </tbody></table></div>
 <div class="cols" style="margin-top:14px">
 <div class="card"><h5 class="ct">The problem Premium solves</h5><p>Learners stay stuck when they repeat the same type of mistake without realising it <em class="ev">hypothesis</em>. Premium takes one check through three steps: find the error, learn why, practise until it stops coming back. Checkers and ChatGPT cover the first step, YouTube the second; a teacher covers all three at a higher price and for fewer essays.</p></div>
-<div class="card"><h5 class="ct">The price, in context</h5><p>3 months ≈ a third of one Bangkok test fee (8,860 THB). 1 month ≈ one hour of private tutoring. Both cost less than a marked video course. Engnovate is cheaper per month (about 3× at its sale price, 2.3× at list), so Premium only wins if the lessons matter, which the positioning test checks. We compare prices only and make no claim about outcomes such as "skip the retake".</p></div>
+<div class="card"><h5 class="ct">The price, in context</h5><p>3 months ≈ a third of one Bangkok test fee (8,860 THB). 1 month ≈ one hour of private tutoring. Both cost less than a marked video course. Premium costs about 3× Engnovate's sale price per month (2.3× its list price, 1-month plans), so Premium only wins if the lessons matter, which the positioning test checks. We compare prices only and make no claim about outcomes such as "skip the retake".</p></div>
 <div class="card"><h5 class="ct">Four skills for a one-skill problem</h5><p>Writing is why they come in. The other skills help if their overall band needs work or for revision before the test. The page doesn't sell Premium as a "Writing package", and "Is Premium right for you?" says when it's more than they need.</p></div>
 </div>
 <h4 class="sub">Measure</h4>
@@ -707,7 +707,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div><h4 class="sub" style="margin-top:12px">Checkout</h4>
 <ul style="font-size:15px">
 <li>Plan → already signed in, nothing to re-enter → <b>PromptPay QR</b> (scan with a banking app) or card. USD prices from the brief; THB display is a localisation step.</li>
-<li><b>Today:</b> the Thai checkout asks for a phone number with +84 as the default code and invites a consultant call (one walkthrough on a Thai connection with a test account).</li>
+<li><b>Today:</b> the Thai checkout asks for a phone number with +84 as the default code and invites a consultant call (one walkthrough on a Thai connection with a test account created in Vietnam, which may explain the +84).</li>
 <li><b>Change:</b> no phone number. If the gateway requires one, default to +66 with <i>"Only used for payment. We won't call you."</i> Remove the consultant line.</li>
 <li><b>Before the pay button:</b> <i>"Before you pay: no refund if you stop before your plan ends (PREP Thailand terms). That's why the check, the fix and a sample lesson are free."</i></li>
 <li><b>Payment fails:</b> keep the plan; offer a retry or another method.</li>
@@ -716,7 +716,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <ol class="steps-list">
 <li><b>The lesson on the error they fixed:</b> <i>"Premium is active. Start with the lesson on unclear pronoun reference."</i> If lessons are organised by criterion, open that criterion's lesson.</li>
 <li><b>Back to the same essay:</b> <i>"Back to your essay: 4 issues left."</i> They fix the rest from the original check, each with up to two checks. The essay isn't re-marked, so the band stays as it was.</li>
-<li><b>A Task 2 practice test</b> on a similar prompt, with AI feedback, to apply the lesson to a new essay.</li>
+<li><b>A Task 2 practice test</b> on a similar prompt, with AI feedback <em class="ev">assumption</em>, to apply the lesson to a new essay.</li>
 <li><b>Week 1 opens:</b> the existing lesson and practice order, starting from their weakest criterion (a starting point, not a personalised plan).</li>
 <li><b>Receipt</b> by email if available and on LINE <em class="ev">assumption</em>. There's no welcome call or upsell.</li>
 </ol></div>
@@ -734,7 +734,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div><b>Guardrail</b>Refund requests and complaints</div>
 </div>
 <div class="two">
-<div class="pos"><b>If it works</b>Scale using the rules in <a href="#measure">Measurement</a>.</div>
+<div class="pos"><b>If it works</b>Scale as set out in <a href="#measure">Measurement</a>, organic first.</div>
 <div class="neg"><b>If it doesn't</b>Many payment failures → review methods and the QR flow. Drop-off right before the pay button → the no-refund rule may be one reason; propose a short refund window to PREP (a company decision, not a growth one).</div>
 </div>
 </article>
@@ -758,7 +758,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <p style="font-size:15px;margin-top:12px">We don't call, chat to close the sale, or run countdowns. The LINE account auto-replies: <i>"This channel doesn't take replies. Help: {link}."</i></p>
 <a class="btn red" href="#prototype/8">Open the "Not now" screen</a>
 <div class="two">
-<div class="why"><b>Why this approach</b>Learners come back for something new (a fresh free check, an exam getting closer), so no message reads as a pitch. Thai learners already complain about persistent sales calls. Three messages are few enough not to annoy anyone, and each leads to something they can do.</div>
+<div class="why"><b>Why this approach</b>Learners come back for something new (a fresh free check, an exam getting closer), so no message reads as a pitch. At least one Thai app review of PREP complains about repeated sales calls. Three messages are few enough not to annoy anyone, and each leads to something they can do.</div>
 <div class="whynot"><b>Why not the alternative</b>Phone follow-ups, discount codes, "offer ends tonight" timers, or treating re-engagement as an upsell step after purchase.</div>
 </div>
 <h4 class="sub">Measure</h4>
@@ -784,14 +784,14 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="root"><span class="tag">Business outcome</span><b>Paid Orders and Visitor-to-Paid CVR</b><span class="tag">read by traffic source</span></div>
 <div class="kids">
 <div class="kid"><small>Discover</small><b>Tool Visitors</b>Are the channels bringing people to the check page?</div>
-<div class="kid"><small>Try</small><b>Result Rate</b>Do visitors who paste an essay get a result?</div>
-<div class="kid k"><small>First Fix</small><b>First Fix Success Rate</b>Do learners act on the feedback?</div>
+<div class="kid"><small>Try</small><b>Result Rate</b>Do visitors get a result?</div>
+<div class="kid k"><small>First Fix</small><b>First Fix Success Rate</b>Can learners fix an issue using the feedback?</div>
 <div class="kid"><small>Decide</small><b>Premium-to-Checkout Rate</b>Does the plan page make Premium worth paying for?</div>
 <div class="kid"><small>Buy</small><b>Checkout-to-Purchase Rate</b>Can learners complete payment easily?</div>
 <div class="kid"><small>Re-engagement</small><b>Returning-user Orders</b>Do learners who left come back and buy?</div>
 </div></div>
 <div class="cols" style="margin-top:18px">
-<div class="card"><h4 class="ct">Visitor-to-Paid CVR</h4><p>Unique new paying customers ÷ unique check-page visitors from the same weekly cohort, counting purchases within 30 days of the first visit.</p></div>
+<div class="card"><h4 class="ct">Visitor-to-Paid CVR</h4><p>Unique new paying customers ÷ unique check-page visitors from the same weekly cohort, counting purchases within 60 days of the first visit, so orders after the free check renews are included.</p></div>
 <div class="card"><h4 class="ct">How we read the numbers</h4><p>Split by traffic source, since people searching for "free" may not behave like the core segment. Each stage is compared with the same step in PREP's current funnel.</p></div>
 <div class="card"><h4 class="ct">What First Fix Success can and can't tell us</h4><p>It shows a learner acted on feedback once, not that their band went up. When orders come in, we check whether learners with a First Fix buy more often. If they don't, we drop it as the activation metric and track Paid Orders directly.</p></div>
 </div>
@@ -810,8 +810,8 @@ textarea.fld:disabled{background:#f1f2f4}
 <h4 class="sub" style="margin-top:22px">Across the whole funnel</h4>
 <div class="two">
 <div class="pos"><b>Scale</b><ul>
-<li><b>The funnel consistently generates paid orders at an acceptable acquisition cost:</b> put more into organic distribution first, then bring the same flow to Writing Task 1 and Speaking.</li>
-<li><b>Paid acquisition</b> grows only when orders are steady and the cost per order fits PREP's real economics.</li>
+<li><b>The funnel consistently generates paid orders at a cost per order below PREP's target:</b> put more into organic distribution first, then bring the same flow to Writing Task 1 and Speaking.</li>
+<li><b>Paid acquisition</b> grows only when orders are steady and the cost per order stays below PREP's target.</li>
 </ul></div>
 <div class="neg"><b>Rethink</b><ul>
 <li><b>Learners fix sentences but don't buy:</b> the problem is the paid offer. Revisit what Premium is sold as, its positioning and how prices are shown.</li>
@@ -825,7 +825,7 @@ textarea.fld:disabled{background:#f1f2f4}
 <div class="cols">
 <div class="card"><h4 class="ct">Acquisition message</h4><p><b>Idea:</b> learners respond more to a diagnosis than to a free tool.</p><p><b>A:</b> <i>"Free instant IELTS Writing check"</i><br><b>B:</b> <i>"Find what's costing you marks and fix it"</i></p><p><b>Measured by:</b> clicks to the check page and Result Rate, using two search ad versions.</p></div>
 <div class="card"><h4 class="ct">Activation experience</h4><p><b>Idea:</b> a short lesson before the rewrite helps more learners get the fix right.</p><p><b>A:</b> fix the sentence first, then the sample lesson<br><b>B:</b> sample lesson first, then the fix</p><p><b>Measured by:</b> First Fix Success Rate, with Premium-to-Checkout Rate alongside.</p></div>
-<div class="card"><h4 class="ct">Premium positioning</h4><p><b>Idea:</b> Premium sells better as a way to learn, since cheaper checkers already offer unlimited checks.</p><p><b>A:</b> <i>"Learn what's costing you marks"</i> with the sample lesson<br><b>B:</b> <i>"Unlimited practice with AI feedback"</i></p><p><b>Measured by:</b> Premium-to-Checkout Rate, with Paid Orders alongside.</p></div>
+<div class="card"><h4 class="ct">Premium positioning</h4><p><b>Idea:</b> Premium sells better as a way to learn, since cheaper checkers already offer unlimited checks.</p><p><b>A:</b> <i>"Learn what's costing you marks"</i> with the sample lesson<br><b>B:</b> <i>"Unlimited practice for all 4 skills"</i></p><p><b>Measured by:</b> Premium-to-Checkout Rate, with Paid Orders alongside.</p></div>
 </div>
 </div></section>
 
@@ -856,9 +856,9 @@ const STAGES=["trigger","discover","try","fix","decide","buy","re"];
 const SN={trigger:"Trigger",discover:"Discover",try:"Try",fix:"First Fix",decide:"Decide",buy:"Buy",re:"Re-engagement"};
 let booted=false;
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1));
+  let h;try{h=decodeURIComponent(location.hash.slice(1))}catch{h=""}
   let [v,sub]=h.split("/");
-  if(v==="main")return;
+  if(v==="main"&&booted)return;
   if(!VIEWS.includes(v))v="overview";
   document.querySelectorAll(".view").forEach(el=>el.classList.toggle("on",el.dataset.view===v));
   document.querySelectorAll(".tabs a").forEach(a=>{if(a.dataset.v===v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
@@ -880,7 +880,7 @@ window.addEventListener("hashchange",route);
 
 const S=[
 {k:"trigger",n:"Trigger",f:"Outside the funnel",g:"Reach the band I keep missing before my deadline.",d:"Build the message and channels around one trigger: \"I just got my result and I'm stuck on one skill.\"",y:"Retakes and missed scores leave a trail in Thai searches and forum posts.",no:"Scholarships as the main trigger: they barely appear in Thai search suggestions.",m:"Not tracked. It decides the message and channels.",sc:null},
-{k:"discover",n:"Discover",f:"Acquisition",g:"Find a free, credible way to check my essay.",d:"Organic first. Google sends people searching for a free check to a page where they paste their essay. TikTok proves it with 45-second fixes. Pantip and Facebook groups are where learners already ask strangers to mark essays. Search ads add early traffic to learn from.",y:"They already look for a free checker, and meeting that demand is a cheaper start than creating new demand.",no:"Ads that lead to a phone-number form: that path needs a sales team.",m:"Tool Visitors, by channel.",sc:0},
+{k:"discover",n:"Discover",f:"Acquisition",g:"Find a free, credible way to check my essay.",d:"Organic first. Google sends people searching for a free check to a page where they paste their essay. TikTok proves it with 45-second fixes. Pantip and Facebook groups are where learners talk about IELTS, and some ask for essay marking. Search ads add early traffic to learn from.",y:"They already look for a free checker, and meeting that demand is a cheaper start than creating new demand.",no:"Ads that lead to a phone-number form: that path needs a sales team.",m:"Tool Visitors, by channel.",sc:0},
 {k:"try",n:"Try",f:"Acquisition → Activation",g:"See where I'm losing marks, without signing up.",d:"Paste your own essay, no account. Get a band range, the four criteria and two explained issues from your weakest criterion.",y:"Mistakes in your own essay are probably more convincing than a quiz result, and the account request comes after the value.",no:"A fixed prompt that only shows a score (PREP's current page), or a long list of thin comments.",m:"Result Rate: learners who get a result ÷ tool visitors.",sc:1},
 {k:"fix",n:"First Fix",f:"Activation",key:1,g:"Know whether I can actually fix it myself.",d:"One-tap LINE sign-in that uses the monthly free Writing check. See every issue, rewrite one sentence, get it checked, up to two tries.",y:"It answers the biggest fear, which is reading feedback without knowing how to fix it.",no:"Showing a new band after one fixed sentence. It's unlikely to move, and an unchanged number would make them doubt the result.",m:"First Fix Success Rate, a candidate activation metric.",sc:3},
 {k:"decide",n:"Decide",f:"Revenue",g:"Work out whether paid help is worth it, and which plan fits my exam date.",d:"A \"What's next\" screen answers what a consultant would: the fixed sentence, a sample lesson on that exact error, a Week 1 preview, plans dated against the exam, and an honest \"Is Premium right for you?\".",y:"Premium is a better fit for learners who need structured lessons as well as practice. If they only need more checks, cheaper tools fit them better.",no:"Preselected plans, \"Most popular\" badges, countdowns, a consultant call.",m:"Premium-to-Checkout Rate.",sc:4},
@@ -921,10 +921,10 @@ function judge(t){
   const n=s.toLowerCase().replace(/[^a-z\s]/g," ").replace(/\s+/g," ").trim();
   if(n==="this is why it is important")return{r:"f",msg:"This is the original sentence. Say what \"this\" and \"it\" refer to."};
   const topic=new Set((n.match(new RegExp(NAMES.source,"g"))||[])).size;
-  const link=/\b(why|because|so|therefore|reason|means|which)\b/.test(n);
+  const link=/\b(why|therefore|reason|which|hence|thus)\b/.test(n);
   const vagueIt=/\bit (is|was|seems)( very| so| really)? \w+$/.test(n)||/\bit (matters|helps)$/.test(n);
   // shortcut: rule-based demo that only judges rewrites of this one sentence; anything else is out of scope and costs no attempt
-  if(topic<2&&!/\b(this|that|it|important|matters|why)\b/.test(n))return{v:"This demo can only check a rewrite of the underlined sentence. Rewrite that sentence and say what \"this\" refers to."};
+  if(topic<2&&!/\b(important|matters|why|reason)\b/.test(n))return{v:"This demo can only check a rewrite of the underlined sentence. Rewrite that sentence and say what \"this\" refers to."};
   if(topic<2)return{r:"f",msg:"It still isn't clear what \"this\" refers to. Name the idea, for example job skills or practical training."};
   if(vagueIt)return{r:"p",msg:"One part still off: \"it\" still doesn't say what is important. Name the thing."};
   if(!link)return{r:"p",msg:"One part still off: keep the link to the sentence before, for example \"That is why…\"."};
@@ -973,22 +973,22 @@ const SCR=[
   const done=ps.fix==="s"||ps.fix==="f";let res="";
   if(ps.fb&&ps.fb.v)res=`<div class="fb v" role="alert">${ps.fb.v}</div>`;
   else if(ps.fix==="s")res=`<div class="fb s"><span class="okm">✓ Issue fixed: unclear pronoun reference</span><br>Passed on check ${ps.tries} of 2.</div><button class="pbtn" data-go="4">What's next</button>`;
-  else if(ps.fix==="f")res=`<div class="fb f"><span class="bad">Not fixed after 2 checks.</span> ${ps.fb?ps.fb.msg:""}</div>${ps.sample?`<div class="fb v"><b>Sample fix:</b> ${SAMPLE}</div><button class="pbtn" data-go="4">Continue</button>`:`<button class="pbtn alt" data-act="sample">Show a sample fix</button>`}`;
-  else if(ps.fb&&ps.fb.r)res=`<div class="fb ${ps.fb.r==="p"?"p":"f"}"><span class="${ps.fb.r==="p"?"warn":"bad"}">${ps.fb.r==="p"?"Partly fixed.":"Not fixed yet."}</span> ${ps.fb.msg}</div>`;
+  else if(ps.fix==="f")res=`<div class="fb f" role="alert"><span class="bad">Not fixed after 2 checks.</span> ${ps.fb?ps.fb.msg:""}</div>${ps.sample?`<div class="fb v"><b>Sample fix:</b> ${SAMPLE}</div><button class="pbtn" data-go="4">Continue</button>`:`<button class="pbtn alt" data-act="sample">Show a sample fix</button>`}`;
+  else if(ps.fb&&ps.fb.r)res=`<div class="fb ${ps.fb.r==="p"?"p":"f"}" role="alert"><span class="${ps.fb.r==="p"?"warn":"bad"}">${ps.fb.r==="p"?"Partly fixed.":"Not fixed yet."}</span> ${ps.fb.msg}</div>`;
   return `<span class="sim">Simulated feedback, not AI</span><div class="small">All 5 issues, Coherence first</div><div class="iss"><div class="small">Fix this sentence (Coherence &amp; Cohesion)</div>Many graduates cannot find jobs. <u>${ORIG}</u><div class="small" style="margin-top:4px">Rule: say what "this" and "it" refer to.</div></div><label class="flab" for="fx">Your rewrite of the underlined sentence</label><textarea class="fld" id="fx" data-in="fx" placeholder="Rewrite the underlined sentence…"${done?" disabled":""}>${esc(ps.fixText)}</textarea><button class="pbtn" data-act="check"${done?" disabled":""}>Check my fix</button><div class="small" style="margin-top:6px">${done?"":`Checks left: ${2-ps.tries} of 2. Checking doesn't use your monthly check`}</div><div aria-live="polite">${res}</div><h4>Other issues</h4>${issuesTop.slice(1).concat(issuesMore).map(x=>`<div class="iss muted"><div class="small">${x.c}</div>${x.q}</div>`).join("")}<p class="small">Free accounts fix one sentence. The rest stay visible.</p>`;}},
 {t:"What's next",st:"Decide",main:1,d:"The screen that replaces the consultant: the sentence they fixed (in their own words), a sample lesson on that exact error, what Premium covers next, a Week 1 preview, and their exam date.",h:()=>{
   let top;
   if(ps.fix==="s")top=`<div class="okm">✓ Issue fixed: unclear pronoun reference</div><div class="fld small"><s>${ORIG}</s><br><b>${esc(ps.fixText.trim())}</b></div><p class="small">One sentence is better. Your band estimate doesn't change from one sentence.</p>`;
   else if(ps.sample)top=`<div class="warn">Not fixed yet. Here's the sample fix:</div><div class="fld small"><s>${ORIG}</s><br><b>${SAMPLE}</b></div>`;
   else top=`<div class="fb p">You haven't fixed a sentence yet.</div><button class="pbtn alt" data-go="3">Go back and try the fix</button>`;
-  return `${top}<h4>Sample lesson from Premium</h4>${lesson("Lesson")}<p class="small" style="margin-top:8px">Premium continues from here: the rest of the Coherence lessons, then practice tests with AI feedback.</p><div class="fld small"><b>Week 1 preview</b><br>3 Coherence lessons<br>2 Task 2 practice tests<br>Back to your essay: ${left()} issues left</div>${examFields()}<button class="pbtn" data-go="5">See Premium plans</button><button class="pbtn alt" data-go="8">Not now: save my result</button>`;}},
+  return `${top}<h4>Sample lesson from Premium</h4>${lesson("Lesson")}<p class="small" style="margin-top:8px">Premium continues from here: the rest of the Coherence lessons, then practice tests.</p><div class="fld small"><b>Week 1 preview</b><br>3 Coherence lessons<br>2 Task 2 practice tests<br>Back to your essay: ${left()} issues left</div>${examFields()}<button class="pbtn" data-go="5">See Premium plans</button><button class="pbtn alt" data-go="8">Not now: save my result</button>`;}},
 {t:"Plans",st:"Decide",main:1,d:"The brief's prices, with the total as large as the monthly price. Nothing is preselected. With an exam date, the shortest plan that lasts past it is labelled, using real end dates. What's not included is stated plainly.",h:()=>{
   const info=examInfo(),cov=covering(info);let note="";
   if(!info&&!ps.noExam)note=`<div class="fb v">Add your exam date to see which plan lasts past it.</div>`;
   else if(info&&info.past)note=`<div class="fb p">That exam date has passed. Change it above.</div>`;
-  else if(info&&info.weeks<=2)note=`<div class="fb p">With ${info.days<14?info.days+" day"+(info.days===1?"":"s"):"2 weeks"} left, start with the issues you've seen. The shortest plan is 1 month.</div>`;
+  else if(info&&info.weeks<=2)note=`<div class="fb p">${info.days===0?"With the exam today":"With "+(info.days<14?info.days+" day"+(info.days===1?"":"s"):"2 weeks")+" left"}, start with the issues you've seen. The shortest plan is 1 month.</div>`;
   else if(info&&cov<0)note=`<div class="fb v">Your exam is more than 3 months away, so we don't point you to a plan. Choose what suits you.</div>`;
-  return `<h3>Learn what's costing you marks, then keep practising toward band ${ps.target||"your target"}.</h3>${examFields()}${sel("target2","target","Target band",TB)}${note}${ps.paid?`<div class="fb s">You already have IELTS Premium, ${PL[ps.paidPlan].n} (demo). The plan can't be changed after payment here.</div>`:""}<div role="radiogroup" aria-label="Premium plans">${PL.map((p,i)=>`<label class="plan"><input type="radio" name="plan" value="${i}" data-in="plan"${ps.plan===i?" checked":""}${ps.paid?" disabled":""}><span class="rad" aria-hidden="true"></span><b>${p.n}: $${p.p} total</b> <span class="small">${p.pm}</span><div class="small">Access until ${fmt(addM(today(),p.m))}</div>${cov===i?`<div class="rec">Lasts past your exam on ${fmt(info.e)}</div>`:""}</label>`).join("")}</div><p class="small"><b>Included:</b> full video lessons 0 → 7.0+, and unlimited practice tests for all 4 skills, with AI feedback.<br><b>Not included:</b> a score guarantee, or a teacher answering your questions.</p><details class="lesson" style="border-color:#cfd3da"><summary>Is Premium right for you?</summary><div class="lb">It may be more than you need if you only want a few more checks (free checks renew monthly), or if you need a teacher to answer your questions.</div></details><button class="pbtn" data-go="6"${ps.plan<0?" disabled":""}>Continue to payment</button>${ps.plan<0?`<p class="small" style="text-align:center;margin-top:6px">Choose a plan to continue.</p>`:""}`;}},
+  return `<h3>Learn what's costing you marks, then keep practising toward band ${ps.target||"your target"}.</h3>${examFields()}${sel("target2","target","Target band",TB)}${note}${ps.paid?`<div class="fb s">You already have IELTS Premium, ${PL[ps.paidPlan].n} (demo). The plan can't be changed after payment here.</div>`:""}<div role="radiogroup" aria-label="Premium plans">${PL.map((p,i)=>`<label class="plan"><input type="radio" name="plan" value="${i}" data-in="plan"${ps.plan===i?" checked":""}${ps.paid?" disabled":""}><span class="rad" aria-hidden="true"></span><b>${p.n}: $${p.p} total</b> <span class="small">${p.pm}</span><div class="small">Access until ${fmt(addM(today(),p.m))}</div>${cov===i?`<div class="rec">Lasts past your exam on ${fmt(info.e)}</div>`:""}</label>`).join("")}</div><p class="small"><b>Included:</b> full video lessons 0 → 7.0+, and unlimited practice tests for all 4 skills.<br><b>Not included:</b> a score guarantee (not in PREP Thailand's terms), or a teacher answering your questions.</p><details class="lesson" style="border-color:#cfd3da"><summary>Is Premium right for you?</summary><div class="lb">It may be more than you need if you only want a few more checks (free checks renew monthly), or if you need a teacher to answer your questions.</div></details><button class="pbtn" data-go="6"${ps.plan<0?" disabled":""}>Continue to payment</button>${ps.plan<0?`<p class="small" style="text-align:center;margin-top:6px">Choose a plan to continue.</p>`:""}`;}},
 {t:"Checkout",st:"Buy",main:1,d:"Already signed in, nothing to re-enter. PromptPay QR or card, with no phone number or consultant line anywhere on the page. The refund rule appears before the pay button. Payment is mocked.",h:()=>{
   if(ps.plan<0)return `<h3>Checkout</h3><div class="fb p">Choose a plan first.</div><button class="pbtn" data-go="5">See plans</button>`;
   const p=PL[ps.plan];
@@ -998,7 +998,7 @@ const SCR=[
   if(!ps.paid)return `<h3>Not paid yet</h3><div class="fb p">This screen appears after checkout.</div><button class="pbtn" data-go="${ps.plan<0?5:6}">${ps.plan<0?"See plans":"Go to checkout"}</button>`;
   return `<div class="okm">✓ Premium is active: ${PL[ps.paidPlan].n}</div><h3>Start with the lesson on unclear pronoun reference.</h3>${lesson("Lesson 1 of 3")}<button class="pbtn" data-go="9">Back to your essay: ${left()} issues left</button><button class="pbtn alt" data-act="static" data-msg="Static mock: the practice test isn't part of this demo.">Try a Task 2 practice test</button><p class="small" style="margin-top:10px">Receipt sent to LINE.</p>`;}},
 {t:"Not now",st:"Re-engagement",main:0,d:"A learner who isn't ready can leave. The result stays saved, and they choose whether to hear from us. The box is never pre-ticked, and messages stop at three or on purchase.",h:()=>`<h3>Your result is saved</h3><div class="fld small">Private link: <b>prepedu.com/th/r/7f3k…</b><br>Only people with the link can open it. You can delete it any time.</div><label class="chk"><input type="checkbox" id="optin" data-in="optin"${ps.optIn?" checked":""}> Message me on LINE when my free check renews. Up to 3 messages, and you can stop any time.</label>${ps.optIn?`<div class="fb s">Done. Next message: when your free Writing check renews next month.</div>`:`<p class="small">No box ticked, no messages.</p>`}<p class="mock">Demo: nothing is stored or sent.</p><button class="pbtn alt" data-go="5">See plans anyway</button><button class="pbtn alt" data-go="4">Back to What's next</button>`},
-{t:"Back to your essay",st:"Buy",main:0,d:"After the lesson, the learner returns to the same essay and fixes the remaining issues from the original check. Each works like the free fix: up to two checks per sentence. Not repeated in this demo.",h:()=>`<div class="okm">${ps.fix==="s"?"✓ 1 of 5 fixed":"Premium active"}</div><h3>Your essay: ${left()} issues left</h3>${(ps.fix==="s"?issuesTop.slice(1):issuesTop).concat(issuesMore).map(x=>`<div class="iss"><div class="small">${x.c}</div>${x.q}<button class="lnk" data-act="static" data-msg="Each fix works like the free one: up to two checks per sentence. Not repeated in this demo." style="display:block">Fix this sentence</button></div>`).join("")}<p class="small">The essay isn't re-marked, so your band estimate stays the same until you check a new essay.</p><button class="pbtn alt" data-go="7">Back to Premium home</button>`}
+{t:"Back to your essay",st:"Buy",main:0,d:"After the lesson, the learner returns to the same essay and fixes the remaining issues from the original check. Each works like the free fix: up to two checks per sentence. Not repeated in this demo.",h:()=>!ps.paid?SCR[7].h():`<div class="okm">${ps.fix==="s"?"✓ 1 of 5 fixed":"Premium active"}</div><h3>Your essay: ${left()} issues left</h3>${(ps.fix==="s"?issuesTop.slice(1):issuesTop).concat(issuesMore).map(x=>`<div class="iss"><div class="small">${x.c}</div>${x.q}<button class="lnk" data-act="static" data-msg="Each fix works like the free one: up to two checks per sentence. Not repeated in this demo." style="display:block">Fix this sentence</button></div>`).join("")}<p class="small">The essay isn't re-marked, so your band estimate stays the same until you check a new essay.</p><button class="pbtn alt" data-go="7">Back to Premium home</button>`}
 ];
 const scr=document.getElementById("scr"),stepsEl=document.getElementById("steps"),toastEl=document.getElementById("toast"),lab=document.getElementById("lab");
 const MAIN=SCR.map((s,i)=>s.main?i:-1).filter(i=>i>=0);
@@ -1052,7 +1052,7 @@ scr.addEventListener("change",e=>{
   const t=e.target,k=t.dataset.in;if(!k)return;
   if(k==="target"){ps.target=t.value;render("#"+t.id);}
   else if(k==="last"){ps.last=t.value;}
-  else if(k==="exam"){ps.exam=t.value;render("#exam");}
+  else if(k==="exam"){if(t.value&&+t.value.slice(0,4)<new Date().getFullYear())return;ps.exam=t.value;render("#exam");}
   else if(k==="noexam"){ps.noExam=t.checked;if(ps.noExam)ps.exam="";render("#noexam");}
   else if(k==="plan"){if(ps.paid)return;ps.plan=+t.value;render(`[data-in="plan"][value="${t.value}"]`);}
   else if(k==="meth"){ps.method=t.value;render(`[data-in="meth"][value="${t.value}"]`);}
